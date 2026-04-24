@@ -226,3 +226,6 @@ Desktop.ini
 *.dylib
 *.obj
 *.lib
+
+# Secret stuff
+config.py
